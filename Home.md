@@ -79,5 +79,6 @@ To evaluate my model, I looked at the ROC curve for both of them. Comparing the 
 ![ROC_models](https://user-images.githubusercontent.com/82927170/208225826-fac16087-c0e1-4844-8e18-56df5845bec7.png)
 ![GB_ranks](https://user-images.githubusercontent.com/82927170/208225980-10621663-41d3-4c86-bfe6-cc2dce5f9017.png)
 
-#### Note: To make this research reproducible, I containerized everything using docker and all the reports should be in a folder called "html_plots_and_tables" and the plots linked to the final reports in that folder are in a sub-directory called "subplots". 
+#### Note: 
+To make this research reproducible, I containerized everything using docker and all the reports should be in a folder called "html_plots_and_tables" and the plots linked to the final reports in that folder are in a sub-directory called "subplots". 
 
